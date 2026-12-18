@@ -30,10 +30,8 @@
 | Project | Description |
 |---------|-------------|
 | OussaFlix | Multi-platform media streaming application |
-| AMG | Full Stack e-learning platform |
 | OussaTube | Rust-based desktop application |
 | OussaServer | Self-hosted media server and automation |
-| BAC Maroc | Python-based exam archive automation |
 
 ## 📊 GitHub Statistics
 
